@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <title>zhong的個人介紹網站</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .fakeimg {
+      height: 200px;
+      background: #fbffff;
+    }
+    .custom-navbar{
+      background-color: #d8cfc4;
+    }
+    .custom-navbar .nav-link,
+    .custom-navbar .navbar-brand{
+      color: #264653;
+    }
+    .custom-navbar .nav-link:hover{
+      color:#4c5066;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="jumbotron text-center mb-0">
+  <h1>zhong 的個人網站</h1>
+  <p>記錄我的學習、興趣與生活</p> 
+</div>
+
+<nav class="navbar navbar-expand-sm navbar-light custom-navbar sticky-top">
+  <a class="navbar-brand" href="#">My Website</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="collapsibleNavbar">
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link" href="#about">About Me</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#learning">Learning Record</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#leisure">Leisure & Entertainment</a>
+      </li>    
+    </ul>
+  </div>  
+</nav>
+
+<div class="container mt-4">
+  <div class="row">
+
+    <div class="col-sm-4">
+      <h2 id="about">About Me</h2>
+      <h5>個人簡介</h5>
+
+      <img src="111.jpg" class="img-fluid rounded-circle mb-3" alt="照片111">
+
+      <p>
+        我叫鍾欣庭 目前就讀高雄科技大學 供應鏈管理系二年級 
+      
+      </p>
+
+      <h3>網站內容</h3>
+      <p>快速瀏覽</p>
+
+      <ul class="nav nav-pills flex-column">
+        <li class="nav-item">
+          <a class="nav-link active" href="#about">自我介紹</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#learning">課程心得</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#leisure">休閒娛樂</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" href="#">尚未開放</a>
+        </li>
+      </ul>
+
+      <hr class="d-sm-none">
+    </div>
+
+    <div class="col-sm-8">
+
+      <h2 id="learning">Learning Record</h2>
+      <h5>網頁設計學習紀錄</h5>
+      <img src="222.jpg" class="img-fluid rounded border" style="max-width: 350px;max-height: auto;"alt="照片222">
+
+      <p>
+        在資料庫應用這堂課中學習 HTML 與 Bootstrap，
+        了解如何使用現成的元件快速建立網站。
+      </p>
+      <p>
+        透過實際操作，我更清楚網頁結構與版面配置的重要性!!
+      </p>
+
+      <br>
+
+      <h2 id="leisure">Leisure & Entertainment</h2>
+      <h5>興趣與休閒生活</h5>
+      <img src="333.jpg" class="img-fluid rounded border" style="max-width: 350px;max-height: auto;"alt="照片333">
+
+      <p>
+        我喜歡吃美食放鬆心情，
+        偶爾也會和朋友一起看電影.逛市集或從事休閒活動。
+      </p>
+      <p>
+        透過適當的休息與娛樂，能讓我在學習上保持更好的效率與動力。
+      </p>
+
+    </div>
+  </div>
+</div>
+
+<div class="jumbotron text-center mb-0">
+  <p>© 2026 zhong 的個人網站</p>
+</div>
+
+</body>
+</html>
